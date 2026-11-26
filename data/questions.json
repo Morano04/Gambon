@@ -1,0 +1,1271 @@
+{
+  "version": 6,
+  "mode": "zero-storage-live",
+  "questions": [
+    {
+      "id": "q01",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una provincia o ciudad autónoma española que tenga costa",
+      "fact": "España cuenta con más de 7.900 kilómetros de litoral repartidos entre 22 provincias costeras, además de Ceuta y Melilla.",
+      "liveRule": {
+        "type": "es_province",
+        "constraint": "coastal"
+      }
+    },
+    {
+      "id": "q02",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una provincia española de interior (sin salida al mar)",
+      "fact": "De las 50 provincias de España, 28 carecen de costa; Castilla y León reúne por sí sola 9 de ellas.",
+      "liveRule": {
+        "type": "es_province",
+        "constraint": "inland"
+      }
+    },
+    {
+      "id": "q03",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una isla habitada de España",
+      "fact": "Además de las principales islas de Canarias y Baleares, España cuenta con pequeñas islas habitadas como La Graciosa o Nueva Tabarca frente a Alicante.",
+      "liveRule": {
+        "type": "es_island"
+      }
+    },
+    {
+      "id": "q04",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un país miembro actual de la Unión Europea",
+      "fact": "La Unión Europea está integrada por 27 Estados miembros; Malta es el país más pequeño y Francia el más extenso dentro del continente.",
+      "liveRule": {
+        "type": "country",
+        "constraint": "eu"
+      }
+    },
+    {
+      "id": "q05",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad española con conjunto histórico declarado Patrimonio de la Humanidad",
+      "fact": "España es uno de los países con más ciudades Patrimonio de la Humanidad del mundo, desde conjuntos romanos como Mérida hasta renacentistas como Úbeda y Baeza.",
+      "liveRule": {
+        "type": "unesco_es"
+      }
+    },
+    {
+      "id": "q06",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un parque nacional de España",
+      "fact": "La red de Parques Nacionales de España suma 16 espacios protegidos; los Picos de Europa (1918) fue el primero en declararse.",
+      "liveRule": {
+        "type": "es_national_park"
+      }
+    },
+    {
+      "id": "q07",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un río europeo que atraviese o delimite al menos dos países",
+      "fact": "El Danubio ostenta el récord mundial al cruzar o bordear diez países europeos, desde Alemania hasta su desembocadura en el mar Negro.",
+      "liveRule": {
+        "type": "eu_river"
+      }
+    },
+    {
+      "id": "q08",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una cordillera o sistema montañoso de Europa",
+      "fact": "El monte Elbrús (5.642 m), en el Cáucaso, suele considerarse la cima más alta de Europa por delante del Mont Blanc (4.808 m) en los Alpes.",
+      "liveRule": {
+        "type": "eu_mountain_range"
+      }
+    },
+    {
+      "id": "q09",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una capital de un país europeo",
+      "fact": "En Europa conviven grandes metrópolis como Londres o París con capitales diminutas de microestados como Vaduz, San Marino o La Valeta.",
+      "liveRule": {
+        "type": "eu_capital"
+      }
+    },
+    {
+      "id": "q10",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un país de Europa que NO pertenezca a la Unión Europea",
+      "fact": "Tras el Brexit en 2020, el Reino Unido se sumó a países como Suiza, Noruega o Islandia que mantienen acuerdos económicos sin integrar la UE.",
+      "liveRule": {
+        "type": "country",
+        "constraint": "europe_non_eu"
+      }
+    },
+    {
+      "id": "q11",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una capital de provincia de España",
+      "fact": "Las 50 capitales de provincia abarcan desde urbes millonarias como Madrid y Barcelona hasta Teruel y Soria, las menos pobladas.",
+      "liveRule": {
+        "type": "es_province_capital"
+      }
+    },
+    {
+      "id": "q12",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una moneda europea que existiera antes del euro",
+      "fact": "El euro entró en circulación física en enero de 2002 sustituyendo a doce monedas nacionales, entre ellas la peseta española tras 133 años de historia.",
+      "liveRule": {
+        "type": "eu_pre_euro_currency"
+      }
+    },
+    {
+      "id": "q13",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un mar u océano que bañe las costas de Europa",
+      "fact": "Europa está rodeada por los océanos Atlántico y Ártico y más de una quincena de mares interiores o marginales.",
+      "liveRule": {
+        "type": "sea_ocean"
+      }
+    },
+    {
+      "id": "q14",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un río de España",
+      "fact": "Por su longitud, el Tajo (1.007 km) es el río más largo de la península ibérica, mientras que el Ebro (930 km) es el más caudaloso de España.",
+      "liveRule": {
+        "type": "es_river"
+      }
+    },
+    {
+      "id": "q15",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un rey o reina de España desde los Reyes Católicos hasta hoy",
+      "fact": "La dinastía de los Habsburgo reinó en España durante los siglos XVI y XVII antes de dar paso a los Borbones con Felipe V en 1700.",
+      "liveRule": {
+        "type": "spanish_monarch"
+      }
+    },
+    {
+      "id": "q16",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un monumento histórico o arquitectónico famoso de España",
+      "fact": "La Alhambra de Granada y la Sagrada Familia de Barcelona figuran año tras año entre los monumentos más visitados de toda Europa.",
+      "liveRule": {
+        "type": "es_monument"
+      }
+    },
+    {
+      "id": "q17",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad europea que haya albergado unos Juegos Olímpicos (verano o invierno)",
+      "fact": "Atenas acogió los primeros Juegos Olímpicos modernos en 1896 y Barcelona transformó su frente marítimo con los históricos Juegos de 1992.",
+      "liveRule": {
+        "type": "eu_olympic_city"
+      }
+    },
+    {
+      "id": "q18",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un navegante o explorador histórico europeo",
+      "fact": "En 1522, Juan Sebastián Elcano completó a bordo de la nao Victoria la primera circunnavegación de la Tierra iniciada por Fernando de Magallanes.",
+      "liveRule": {
+        "type": "explorer"
+      }
+    },
+    {
+      "id": "q19",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un pintor o pintora célebre de la historia",
+      "fact": "El Museo del Prado conserva la mayor colección del mundo de Velázquez y Goya, dos pilares absolutos de la pintura europea.",
+      "liveRule": {
+        "type": "painter"
+      }
+    },
+    {
+      "id": "q20",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra una de las 24 lenguas oficiales de la Unión Europea",
+      "fact": "El español es la segunda lengua materna más hablada del mundo y una de las 24 lenguas oficiales y de trabajo de la Unión Europea.",
+      "liveRule": {
+        "type": "eu_language"
+      }
+    },
+    {
+      "id": "q21",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un pueblo o civilización histórica que habitara la península ibérica antes del año 1000",
+      "fact": "Antes y después de la llegada de Roma en el 218 a. C., la península fue un crisol de pueblos íberos, celtas, fenicios, visigodos y la posterior presencia andalusí.",
+      "liveRule": {
+        "type": "ancient_iberia"
+      }
+    },
+    {
+      "id": "q22",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un compositor europeo de música clásica",
+      "fact": "Manuel de Falla, Isaac Albéniz y Joaquín Rodrigo llevaron la tradición musical española a las salas de conciertos de todo el mundo.",
+      "liveRule": {
+        "type": "eu_composer"
+      }
+    },
+    {
+      "id": "q23",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un escritor o escritora de la literatura española",
+      "fact": "Seis autores españoles han recibido el Premio Nobel de Literatura, entre ellos Juan Ramón Jiménez, Vicente Aleixandre y Camilo José Cela.",
+      "liveRule": {
+        "type": "es_writer"
+      }
+    },
+    {
+      "id": "q24",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un científico o inventor histórico europeo",
+      "fact": "Santiago Ramón y Cajal y Severo Ochoa representan la cumbre científica española con sus respectivos premios Nobel de Fisiología o Medicina.",
+      "liveRule": {
+        "type": "eu_scientist"
+      }
+    },
+    {
+      "id": "q25",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película dirigida por Pedro Almodóvar",
+      "fact": "Con Todo sobre mi madre (1999) y Hable con ella (2002), Pedro Almodóvar conquistó dos premios Óscar y consolidó su cine como referente mundial.",
+      "liveRule": {
+        "type": "director_film",
+        "directorQid": "Q53096"
+      }
+    },
+    {
+      "id": "q26",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película ganadora del Premio Goya a la Mejor Película",
+      "fact": "Desde 1987 la Academia de Cine entrega el Goya a Mejor Película; Mar adentro (2004) ostenta el récord con 14 estatuillas en una sola edición.",
+      "liveRule": {
+        "type": "goya_film"
+      }
+    },
+    {
+      "id": "q27",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un plato o receta tradicional de la gastronomía española",
+      "fact": "Aunque la paella valenciana y la tortilla de patatas son los iconos más exportados, cada comarca española conserva recetas centenarias propias.",
+      "liveRule": {
+        "type": "es_dish"
+      }
+    },
+    {
+      "id": "q28",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un queso español con Denominación de Origen Protegida",
+      "fact": "España cuenta con 27 quesos amparados por Denominación de Origen Protegida repartidos por casi todas sus comunidades autónomas.",
+      "liveRule": {
+        "type": "es_cheese"
+      }
+    },
+    {
+      "id": "q29",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un país que haya ganado el Festival de Eurovisión",
+      "fact": "Irlanda y Suecia lideran el palmarés histórico de Eurovisión con siete victorias cada uno; España lo ganó en 1968 con Massiel y en 1969 con Salomé.",
+      "liveRule": {
+        "type": "eurovision_winner"
+      }
+    },
+    {
+      "id": "q30",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un artista o banda musical española",
+      "fact": "Desde los pioneros del rock y la copla hasta la ola urbana encabezada por Rosalía o C. Tangana, la música española llena estadios en todo el mundo.",
+      "liveRule": {
+        "type": "es_band"
+      }
+    },
+    {
+      "id": "q31",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una serie de televisión española",
+      "fact": "La casa de papel se convirtió en un fenómeno global sin precedentes al ser la serie de habla no inglesa más vista en la historia de Netflix en su estreno.",
+      "liveRule": {
+        "type": "es_series"
+      }
+    },
+    {
+      "id": "q32",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un museo famoso de España o Europa",
+      "fact": "El llamado Paseo del Arte de Madrid concentra en menos de dos kilómetros tres pinacotecas de referencia mundial: Prado, Reina Sofía y Thyssen.",
+      "liveRule": {
+        "type": "eu_museum"
+      }
+    },
+    {
+      "id": "q33",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una Denominación de Origen o región vinícola de España",
+      "fact": "España es el país con mayor superficie de viñedo del mundo y cuenta con más de 70 Denominaciones de Origen vinícolas.",
+      "liveRule": {
+        "type": "es_wine"
+      }
+    },
+    {
+      "id": "q34",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una fiesta o celebración popular famosa de España",
+      "fact": "España conserva celebraciones únicas declaradas Patrimonio Cultural Inmaterial por la UNESCO, como Las Fallas de Valencia o la Patum de Berga.",
+      "liveRule": {
+        "type": "es_festival"
+      }
+    },
+    {
+      "id": "q35",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club que haya jugado en la Primera División de fútbol de España",
+      "fact": "Solo tres clubes —Real Madrid, FC Barcelona y Athletic Club— han disputado todas las ediciones de Primera División desde 1929.",
+      "liveRule": {
+        "type": "es_club"
+      }
+    },
+    {
+      "id": "q36",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club que haya ganado la UEFA Champions League (o antigua Copa de Europa)",
+      "fact": "Solo 23 clubes europeos han levantado la Orejona desde 1956; el Real Madrid encabeza el palmarés con 15 títulos.",
+      "liveRule": {
+        "type": "ucl_winner"
+      }
+    },
+    {
+      "id": "q37",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra una selección nacional masculina que haya ganado el Mundial o la Eurocopa de fútbol",
+      "fact": "España es la selección más laureada de la historia de la Eurocopa tras conquistar su cuarto título en Alemania 2024.",
+      "liveRule": {
+        "type": "world_euro_winner"
+      }
+    },
+    {
+      "id": "q38",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un tenista español o europeo que haya ganado al menos un Grand Slam individual",
+      "fact": "Rafael Nadal conquistó 14 títulos de Roland Garros, un récord prácticamente inalcanzable en la historia de cualquier gran torneo.",
+      "liveRule": {
+        "type": "tennis_player"
+      }
+    },
+    {
+      "id": "q39",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un piloto campeón del mundo de Fórmula 1",
+      "fact": "Fernando Alonso rompió en 2005 la hegemonía de Ferrari y convirtió a España en potencia televisiva de la Fórmula 1 con sus dos mundiales seguidos.",
+      "liveRule": {
+        "type": "f1_champion"
+      }
+    },
+    {
+      "id": "q40",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un deportista español ganador de una medalla de oro olímpica",
+      "fact": "El piragüista Saúl Craviotto acumula seis medallas olímpicas, lo que le convierte en el deportista español más laureado en la historia de los Juegos.",
+      "liveRule": {
+        "type": "olympic_gold_es"
+      }
+    },
+    {
+      "id": "q41",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un ciclista ganador del Tour de Francia",
+      "fact": "Siete ciclistas españoles han vestido el maillot amarillo final en París, desde Federico Martín Bahamontes en 1959 hasta Alberto Contador en 2009.",
+      "liveRule": {
+        "type": "tour_winner"
+      }
+    },
+    {
+      "id": "q42",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un estadio de fútbol famoso de Europa",
+      "fact": "El Camp Nou y el Santiago Bernabéu figuran entre los estadios con mayor aforo del continente junto a Wembley en Londres.",
+      "liveRule": {
+        "type": "eu_stadium"
+      }
+    },
+    {
+      "id": "q43",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país que tenga la letra «A» como segunda letra de su nombre en español",
+      "fact": "Curiosamente, la mayoría de países que empiezan por C, M o P tienen una «a» en segunda posición: desde Japón y Canadá hasta Catar o Vanuatu.",
+      "liveRule": {
+        "type": "country",
+        "secondLetter": "a"
+      }
+    },
+    {
+      "id": "q44",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra una ciudad importante situada en una isla",
+      "fact": "Tokio, Londres, Singapur o La Habana se asientan sobre islas, aunque muchas veces se olviden sus puentes y canales al caminar por ellas.",
+      "liveRule": {
+        "type": "island_city"
+      }
+    },
+    {
+      "id": "q45",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país del mundo cuyo nombre en español empiece por la letra «C»",
+      "fact": "China, Canadá, Colombia o Cuba son los primeros nombres en venir a la mente, pero casi veinte Estados soberanos comparten la inicial C.",
+      "liveRule": {
+        "type": "country",
+        "startsWith": "c"
+      }
+    },
+    {
+      "id": "q46",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra uno de los 50 estados de Estados Unidos",
+      "fact": "Estados Unidos cuenta con 50 estados; Alaska es el más extenso de todos y Rhode Island el más pequeño en superficie.",
+      "liveRule": {
+        "type": "us_state"
+      }
+    },
+    {
+      "id": "q47",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un desierto famoso del mundo",
+      "fact": "El desierto de Tabernas, en Almería, es el único desierto propiamente dicho de Europa continental y escenario mítico de decenas de wésterns.",
+      "liveRule": {
+        "type": "desert"
+      }
+    },
+    {
+      "id": "q48",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un volcán famoso del mundo",
+      "fact": "Con 3.715 metros sobre el nivel del mar, el Teide no solo es el pico más alto de España, sino también el tercer mayor volcán insular del planeta desde su base oceánica.",
+      "liveRule": {
+        "type": "volcano"
+      }
+    },
+    {
+      "id": "q49",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un estrecho o canal marítimo famoso del mundo",
+      "fact": "El estrecho de Gibraltar separa Europa de África por apenas 14,4 kilómetros en su punto más angosto.",
+      "liveRule": {
+        "type": "strait"
+      }
+    },
+    {
+      "id": "q50",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra una isla grande o famosa situada fuera de Europa",
+      "fact": "Groenlandia es la mayor isla del planeta (excluyendo Australia como continente), con más de dos millones de kilómetros cuadrados.",
+      "liveRule": {
+        "type": "non_eu_island"
+      }
+    },
+    {
+      "id": "q51",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un elemento químico cuyo símbolo tenga una sola letra",
+      "fact": "Solo 14 de los 118 elementos de la tabla periódica poseen un símbolo de una única letra, como la K del potasio (kalium) o la W del wolframio.",
+      "liveRule": {
+        "type": "element",
+        "singleLetterSymbol": true
+      }
+    },
+    {
+      "id": "q52",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un satélite natural (luna) del sistema solar",
+      "fact": "Saturno y Júpiter acumulan más de doscientas lunas entre ambos; Titán posee incluso una atmósfera densa y lagos de metano líquido.",
+      "liveRule": {
+        "type": "moon"
+      }
+    },
+    {
+      "id": "q53",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un animal que tenga patas o pies palmeados",
+      "fact": "Las membranas interdigitales han evolucionado de forma independiente en aves acuáticas, anfibios y mamíferos como el ornitorrinco o la nutria.",
+      "liveRule": {
+        "type": "webbed_animal"
+      }
+    },
+    {
+      "id": "q54",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un hueso del cuerpo humano",
+      "fact": "Un adulto tiene 206 huesos: el más largo es el fémur y el más pequeño el estribo del oído medio, de apenas tres milímetros.",
+      "liveRule": {
+        "type": "bone"
+      }
+    },
+    {
+      "id": "q55",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un órgano del cuerpo humano",
+      "fact": "La piel es el órgano más extenso del cuerpo humano, mientras que el hígado es el órgano interno de mayor tamaño.",
+      "liveRule": {
+        "type": "organ"
+      }
+    },
+    {
+      "id": "q56",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra una forma farmacéutica en la que se presenta un medicamento",
+      "fact": "Desde comprimidos y jarabes hasta parches transdérmicos o colirios, la forma galénica determina la velocidad y vía de absorción del fármaco.",
+      "liveRule": {
+        "type": "medicine_form"
+      }
+    },
+    {
+      "id": "q57",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra una constelación oficial del firmamento",
+      "fact": "La Unión Astronómica Internacional reconoce exactamente 88 constelaciones que dividen la bóveda celeste en ambos hemisferios.",
+      "liveRule": {
+        "type": "constellation"
+      }
+    },
+    {
+      "id": "q58",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un árbol frutal",
+      "fact": "España es líder mundial en producción de aceite de oliva y cítricos gracias a millones de hectáreas de olivos, naranjos y limoneros.",
+      "liveRule": {
+        "type": "fruit_tree"
+      }
+    },
+    {
+      "id": "q59",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra una película ganadora del Óscar a la Mejor Película",
+      "fact": "Titanic (1997) y El Señor de los Anillos: El retorno del rey (2003) comparten con Ben-Hur el récord histórico de 11 premios Óscar.",
+      "liveRule": {
+        "type": "oscar_film"
+      }
+    },
+    {
+      "id": "q60",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un largometraje de animación de Pixar",
+      "fact": "Toy Story (1995) marcó un hito histórico al ser el primer largometraje animado íntegramente por ordenador de la historia del cine.",
+      "liveRule": {
+        "type": "pixar_film"
+      }
+    },
+    {
+      "id": "q61",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un personaje de El Señor de los Anillos",
+      "fact": "J. R. R. Tolkien tardó más de doce años en escribir El Señor de los Anillos, creando incluso idiomas completos como el quenya y el sindarin.",
+      "liveRule": {
+        "type": "lotr_char"
+      }
+    },
+    {
+      "id": "q62",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un planeta o localización famosa del universo Star Wars",
+      "fact": "Muchas escenas icónicas de Naboo se rodaron en la Plaza de España de Sevilla en El ataque de los clones (2002).",
+      "liveRule": {
+        "type": "star_wars"
+      }
+    },
+    {
+      "id": "q63",
+      "category": "sociedad",
+      "region": "global",
+      "prompt": "Nombra una compañía o estudio famoso de videojuegos",
+      "fact": "España cuenta con estudios reconocidos internacionalmente como MercurySteam (creadores de Metroid Dread) o Tequila Works.",
+      "liveRule": {
+        "type": "vg_company"
+      }
+    },
+    {
+      "id": "q64",
+      "category": "deportes",
+      "region": "global",
+      "prompt": "Nombra un deporte en el que esté permitido patear el balón o pelota",
+      "fact": "Además del fútbol tradicional, existen disciplinas híbridas sorprendentes como el sepak takraw asiático o el fútbol gaélico irlandés.",
+      "liveRule": {
+        "type": "kicking_sport"
+      }
+    },
+    {
+      "id": "q65",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un instrumento musical de cuerda",
+      "fact": "Aunque se toca con teclas, el piano es un instrumento de cuerda percutida cuyos macillos golpean cuerdas tensadas de acero.",
+      "liveRule": {
+        "type": "string_instrument"
+      }
+    },
+    {
+      "id": "q66",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un género cinematográfico",
+      "fact": "El género negro (noir) y el wéstern marcaron la edad dorada del cine, y Almería llegó a acoger más de cien rodajes de wéstern europeo.",
+      "liveRule": {
+        "type": "film_genre"
+      }
+    },
+    {
+      "id": "q67",
+      "category": "sociedad",
+      "region": "global",
+      "prompt": "Nombra una prenda de ropa o calzado que se lleve de cintura para abajo",
+      "fact": "Desde pantalones vaqueros y faldas hasta prendas tradicionales como el kilt escocés, la variedad de indumentaria inferior es inmensa.",
+      "liveRule": {
+        "type": "lower_clothing"
+      }
+    },
+    {
+      "id": "q68",
+      "category": "sociedad",
+      "region": "global",
+      "prompt": "Nombra un objeto que suela llevarse en la guantera o el maletero de un coche",
+      "fact": "En España, la baliza luminosa V16 conectada sustituye obligatoriamente a los clásicos triángulos de emergencia en carretera.",
+      "liveRule": {
+        "type": "car_item"
+      }
+    },
+    {
+      "id": "q69",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un baile o danza tradicional o popular del mundo",
+      "fact": "España posee un patrimonio coreográfico riquísimo que va desde el flamenco andaluz hasta la sardana catalana, la jota aragonesa o la muñeira gallega.",
+      "liveRule": {
+        "type": "dance"
+      }
+    },
+    {
+      "id": "q70",
+      "category": "historia",
+      "region": "global",
+      "prompt": "Nombra una de las Siete Maravillas del Mundo (antiguas o modernas)",
+      "fact": "Solo una de las siete maravillas del mundo antiguo sigue en pie hoy en día: la Gran Pirámide de Guiza en Egipto.",
+      "liveRule": {
+        "type": "world_wonder"
+      }
+    },
+    {
+      "id": "q73",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un castillo, alcázar o fortaleza de España",
+      "fact": "Se estima que en España se conservan más de diez mil castillos, torres y fortalezas fruto de siglos de historia medieval y fronteriza.",
+      "liveRule": {
+        "type": "es_castle"
+      }
+    },
+    {
+      "id": "q74",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una montaña, pico o sierra de España",
+      "fact": "El Teide (3.715 m) es la cumbre más alta de España, mientras que el Mulhacén (3.479 m) ostenta el techo de la península ibérica.",
+      "liveRule": {
+        "type": "es_mountain"
+      }
+    },
+    {
+      "id": "q75",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película del cine español",
+      "fact": "Desde clásicos como Bienvenido, Mister Marshall o Viridiana hasta éxitos recientes como As bestas o La sociedad de la nieve, el cine español abarca más de un siglo.",
+      "liveRule": {
+        "type": "es_film"
+      }
+    },
+    {
+      "id": "q76",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un director o directora de cine español",
+      "fact": "Luis Buñuel, Pedro Almodóvar, Carla Simón, Alejandro Amenábar o J. A. Bayona han llevado el cine español a los mayores festivales del mundo.",
+      "liveRule": {
+        "type": "es_director"
+      }
+    },
+    {
+      "id": "q77",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un actor o actriz de España",
+      "fact": "Penélope Cruz y Javier Bardem han ganado sendos premios Óscar de interpretación, consolidando una generación inolvidable del cine español.",
+      "liveRule": {
+        "type": "es_actor"
+      }
+    },
+    {
+      "id": "q78",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Europa (de cualquier país y categoría)",
+      "fact": "Miles de clubes profesionales y semiprofesionales integran las ligas europeas desde la fundación de los primeros equipos británicos en el siglo XIX.",
+      "liveRule": {
+        "type": "eu_club"
+      }
+    },
+    {
+      "id": "q79",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un monasterio o abadía de España",
+      "fact": "En los monasterios de San Millán de la Cogolla (Suso y Yuso) se escribieron las Glosas Emilianenses, considerados unos de los primeros testimonios escritos en castellano.",
+      "liveRule": {
+        "type": "es_monastery"
+      }
+    },
+    {
+      "id": "q80",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad europea (capital o no)",
+      "fact": "Desde grandes metrópolis como Londres, París o Madrid hasta ciudades medianas con enorme peso histórico como Brujas, Cracovia o Toledo.",
+      "liveRule": {
+        "type": "eu_city"
+      }
+    },
+    {
+      "id": "q81",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un museo situado en España",
+      "fact": "España supera los 1.500 museos y colecciones museográficas repartidas desde grandes pinacotecas nacionales hasta museos comarcales y etnográficos.",
+      "liveRule": {
+        "type": "es_museum"
+      }
+    },
+    {
+      "id": "q82",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra una catedral famosa de España o Europa",
+      "fact": "Las catedrales góticas de Burgos, León, Toledo o Notre-Dame de París representan algunas de las mayores proezas de la arquitectura medieval.",
+      "liveRule": {
+        "type": "cathedral"
+      }
+    },
+    {
+      "id": "q83",
+      "category": "sociedad",
+      "region": "es_eu",
+      "prompt": "Nombra una marca o empresa española muy conocida",
+      "fact": "Empresas nacidas en talleres locales españoles como Zara, Chupa Chups o Camper terminaron convirtiéndose en iconos comerciales presentes en todo el planeta.",
+      "liveRule": {
+        "type": "es_brand"
+      }
+    },
+    {
+      "id": "q84",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una obra clásica de la literatura española o hispanoamericana",
+      "fact": "Don Quijote de la Mancha (1605) sigue siendo la obra literaria más traducida del mundo tras la Biblia.",
+      "liveRule": {
+        "type": "hispanic_lit"
+      }
+    },
+    {
+      "id": "q85",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un futbolista o una futbolista de España (en activo o retirado)",
+      "fact": "España ha conquistado el Mundial masculino (2010), cuatro Eurocopas (1964, 2008, 2012, 2024) y el Mundial femenino (2023) gracias a generaciones brillantes.",
+      "liveRule": {
+        "type": "es_footballer"
+      }
+    },
+    {
+      "id": "q86",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un deportista español famoso fuera del fútbol",
+      "fact": "Más allá del fútbol, España ha dado números uno mundiales en tenis, motociclismo, bádminton, ciclismo, baloncesto o kárate.",
+      "liveRule": {
+        "type": "es_athlete"
+      }
+    },
+    {
+      "id": "q87",
+      "category": "ciencia",
+      "region": "es_eu",
+      "prompt": "Nombra un invento famoso creado por un español o europeo",
+      "fact": "Desde el autogiro de Juan de la Cierva y el submarino eléctrico de Isaac Peral hasta el telescopio de Galileo o la imprenta de Gutenberg.",
+      "liveRule": {
+        "type": "invention"
+      }
+    },
+    {
+      "id": "q89",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un río de España cuyo nombre empiece por la letra «G» o «A»",
+      "fact": "Muchos ríos del centro y sur peninsular conservan la raíz árabe «guad-» (valle o río), como Guadalquivir, Guadiana, Guadalete o Guadarrama.",
+      "liveRule": {
+        "type": "es_river",
+        "startsWithAny": [
+          "g",
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "q90",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra un cabo, golfo o accidente costero famoso de España o Europa",
+      "fact": "El cabo Finisterre fue considerado por los romanos el fin del mundo conocido, aunque el punto más occidental de la Europa continental es el cabo da Roca en Portugal.",
+      "liveRule": {
+        "type": "cape_gulf"
+      }
+    },
+    {
+      "id": "q91",
+      "category": "sociedad",
+      "region": "es_eu",
+      "prompt": "Nombra una universidad histórica o famosa de España o Europa",
+      "fact": "Fundada en 1218, la Universidad de Salamanca es la más antigua de España y una de las cuatro más antiguas de toda Europa junto a Bolonia, Oxford y París.",
+      "liveRule": {
+        "type": "eu_university"
+      }
+    },
+    {
+      "id": "q92",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un idioma o lengua hablada en el mundo",
+      "fact": "Se hablan más de siete mil lenguas en el planeta, aunque casi la mitad de la población mundial utiliza como lengua materna una de las diez más extendidas.",
+      "liveRule": {
+        "type": "language"
+      }
+    },
+    {
+      "id": "q93",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país soberano de África",
+      "fact": "África reúne 54 Estados soberanos reconocidos internacionalmente; Argelia es el más extenso y Seychelles el de menor superficie.",
+      "liveRule": {
+        "type": "country",
+        "continent": "Africa"
+      }
+    },
+    {
+      "id": "q94",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país soberano de Asia",
+      "fact": "Asia alberga cerca del 60 % de la población mundial repartida en casi medio centenar de Estados desde gigantes como China e India hasta diminutas ciudades-Estado.",
+      "liveRule": {
+        "type": "country",
+        "continent": "Asia"
+      }
+    },
+    {
+      "id": "q95",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país soberano de América",
+      "fact": "El continente americano cuenta con 35 países soberanos, de los cuales diecinueve tienen el español como lengua oficial o mayoritaria.",
+      "liveRule": {
+        "type": "country",
+        "continent": "Americas"
+      }
+    },
+    {
+      "id": "q96",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país del mundo que NO tenga salida al mar (país sin litoral)",
+      "fact": "Existen 44 países sin acceso directo al océano; Bolivia y Paraguay son los únicos en América, mientras que Europa suma catorce.",
+      "liveRule": {
+        "type": "country",
+        "landlocked": true
+      }
+    },
+    {
+      "id": "q97",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un país cuyo nombre en español termine en «ia»",
+      "fact": "Decenas de países comparten la terminación latina «-ia» en español, herencia directa de los nombres geográficos clásicos como Italia, Galia o Hispania.",
+      "liveRule": {
+        "type": "country",
+        "endsWith": "ia"
+      }
+    },
+    {
+      "id": "q98",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra cualquier elemento químico de la tabla periódica",
+      "fact": "La tabla periódica actual consta de 118 elementos confirmados; el wolframio fue aislado por primera vez en Vergara (Guipúzcoa) por los hermanos Elhúyar en 1783.",
+      "liveRule": {
+        "type": "element"
+      }
+    },
+    {
+      "id": "q99",
+      "category": "historia",
+      "region": "global",
+      "prompt": "Nombra una persona galardonada con el Premio Nobel (de cualquier categoría)",
+      "fact": "Desde 1901, los Premios Nobel reconocen avances extraordinarios en Física, Química, Medicina, Literatura, Paz y Economía.",
+      "liveRule": {
+        "type": "nobel"
+      }
+    },
+    {
+      "id": "q100",
+      "category": "geografia",
+      "region": "global",
+      "prompt": "Nombra un río importante de América, Asia o África",
+      "fact": "El Amazonas y el Nilo superan los 6.400 kilómetros de longitud, transportando el primero alrededor de una quinta parte de toda el agua dulce fluvial del planeta.",
+      "liveRule": {
+        "type": "world_river"
+      }
+    },
+    {
+      "id": "q101",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra una película de animación que NO sea de Pixar",
+      "fact": "Más allá de Pixar, obras como El viaje de Chihiro, Shrek o la española Robot Dreams han conquistado el corazón de público y crítica en todo el mundo.",
+      "liveRule": {
+        "type": "animated_film"
+      }
+    },
+    {
+      "id": "q102",
+      "category": "sociedad",
+      "region": "global",
+      "prompt": "Nombra un videojuego famoso de la historia",
+      "fact": "Desde Tetris y Pac-Man hasta clásicos españoles de la edad de oro del software como La Abadía del Crimen o Commandos.",
+      "liveRule": {
+        "type": "videogame"
+      }
+    },
+    {
+      "id": "q103",
+      "category": "deportes",
+      "region": "global",
+      "prompt": "Nombra un deporte olímpico (de verano o de invierno)",
+      "fact": "Los Juegos Olímpicos de París 2024 reunieron 32 deportes en el programa oficial, incorporando disciplinas urbanas como el skate y la escalada deportiva.",
+      "liveRule": {
+        "type": "olympic_sport"
+      }
+    },
+    {
+      "id": "q104",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra una raza de perro conocida",
+      "fact": "España cuenta con razas autóctonas milenarias como el galgo español, el mastín del Pirineo, el podenco ibicenco o el perro de agua español.",
+      "liveRule": {
+        "type": "dog_breed"
+      }
+    },
+    {
+      "id": "q105",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra una especia, hierba aromática o condimento de cocina",
+      "fact": "España es referente mundial en el cultivo del azafrán manchego y del pimentón de la Vera y de Murcia, pilares de la cocina ibérica.",
+      "liveRule": {
+        "type": "spice"
+      }
+    },
+    {
+      "id": "q108",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra un dulce o postre tradicional de la repostería española",
+      "fact": "La repostería española combina herencias conventuales, árabes y regionales: desde las torrijas de Semana Santa hasta el turrón de Jijona o la tarta de Santiago.",
+      "liveRule": {
+        "type": "es_dessert"
+      }
+    },
+    {
+      "id": "q109",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un personaje histórico célebre de España",
+      "fact": "Figuras como el Cid, Isabel la Católica, Blas de Lezo, Clara Campoamor o Adolfo Suárez marcaron distintas épocas de la historia española.",
+      "liveRule": {
+        "type": "es_historical_person"
+      }
+    },
+    {
+      "id": "q110",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una comarca o región natural e histórica de España",
+      "fact": "Comarcas como La Mancha, El Bierzo, La Alpujarra, el Empordà o las Rías Baixas definen paisajes, dialectos y culturas propias.",
+      "liveRule": {
+        "type": "es_comarca"
+      }
+    },
+    {
+      "id": "q111",
+      "category": "historia",
+      "region": "es_eu",
+      "prompt": "Nombra un monumento o edificio histórico famoso de Europa (fuera de España)",
+      "fact": "De la Torre Eiffel al Coliseo romano o el Puente Carlos de Praga, Europa concentra algunos de los iconos arquitectónicos más reconocibles del planeta.",
+      "liveRule": {
+        "type": "eu_monument"
+      }
+    },
+    {
+      "id": "q112",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una criatura, dios o personaje de la mitología española, celta o grecorromana",
+      "fact": "Junto a los grandes mitos grecorromanos, la península ibérica conserva un folclore fascinante con seres como el cuélebre asturiano, el basajaun vasco o las xanas.",
+      "liveRule": {
+        "type": "mythology"
+      }
+    },
+    {
+      "id": "q113",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una bebida típica, vino o licor tradicional de España",
+      "fact": "De la horchata valenciana y la sidra asturiana al pacharán navarro, la queimada gallega o el barraquito canario.",
+      "liveRule": {
+        "type": "es_drink"
+      }
+    },
+    {
+      "id": "q114",
+      "category": "historia",
+      "region": "global",
+      "prompt": "Nombra un filósofo o pensador de la historia",
+      "fact": "España aportó figuras universales al pensamiento como Séneca en la Roma clásica, Averroes y Maimónides en al-Ándalus o José Ortega y Gasset y María Zambrano en el siglo XX.",
+      "liveRule": {
+        "type": "philosopher"
+      }
+    },
+    {
+      "id": "q115",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra un tipo de nube o fenómeno meteorológico visible en el cielo",
+      "fact": "Las nubes se clasifican en diez géneros principales desde el siglo XIX; entre las formaciones más espectaculares destacan los cumulonimbos y las nubes lenticulares.",
+      "liveRule": {
+        "type": "cloud"
+      }
+    },
+    {
+      "id": "q116",
+      "category": "sociedad",
+      "region": "global",
+      "prompt": "Nombra un juego de mesa o de cartas clásico o moderno",
+      "fact": "En España conviven juegos tradicionales de baraja española como el mus, la brisca o el tute con fenómenos modernos como Catán, Virus o Código Secreto.",
+      "liveRule": {
+        "type": "boardgame"
+      }
+    },
+    {
+      "id": "q117",
+      "category": "ciencia",
+      "region": "global",
+      "prompt": "Nombra una especie de primate (mono, simio o prosimio)",
+      "fact": "El macaco de Berbería en el peñón de Gibraltar es el único primate no humano que vive en estado silvestre en Europa.",
+      "liveRule": {
+        "type": "primate"
+      }
+    },
+    {
+      "id": "q118",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un color o tonalidad con nombre propio en español",
+      "fact": "El español posee una gran riqueza cromática heredada de pigmentos históricos como el bermellón, el añil, el ocre, el almagre manchego o el azabache.",
+      "liveRule": {
+        "type": "color"
+      }
+    },
+    {
+      "id": "q119",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra un álbum o disco musical icónico (español o internacional)",
+      "fact": "Desde El mal querer de Rosalía o 19 días y 500 noches de Sabina hasta clásicos universales como Abbey Road o Thriller.",
+      "liveRule": {
+        "type": "album"
+      }
+    },
+    {
+      "id": "q139",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Francia",
+      "fact": "Francia cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q142",
+        "countryName": "Francia"
+      }
+    },
+    {
+      "id": "q140",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Italia",
+      "fact": "Italia cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q38",
+        "countryName": "Italia"
+      }
+    },
+    {
+      "id": "q141",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Alemania",
+      "fact": "Alemania cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q183",
+        "countryName": "Alemania"
+      }
+    },
+    {
+      "id": "q142",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Reino Unido",
+      "fact": "Reino Unido cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q145",
+        "countryName": "Reino Unido"
+      }
+    },
+    {
+      "id": "q143",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Polonia",
+      "fact": "Polonia cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q36",
+        "countryName": "Polonia"
+      }
+    },
+    {
+      "id": "q144",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Grecia",
+      "fact": "Grecia cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q41",
+        "countryName": "Grecia"
+      }
+    },
+    {
+      "id": "q145",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Suecia",
+      "fact": "Suecia cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q34",
+        "countryName": "Suecia"
+      }
+    },
+    {
+      "id": "q146",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Reino Unido",
+      "fact": "El fútbol de clubes en Inglaterra / Reino Unido cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q145",
+        "countryName": "Reino Unido"
+      }
+    },
+    {
+      "id": "q147",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Italia",
+      "fact": "El fútbol de clubes en Italia cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q38",
+        "countryName": "Italia"
+      }
+    }
+  ]
+}

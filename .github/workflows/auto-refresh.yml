@@ -1,0 +1,45 @@
+name: Auto-refresco diario de preguntas (Gambón)
+
+on:
+  schedule:
+    # Todos los días a las 04:30 UTC (05:30 CET / 06:30 CEST en Madrid)
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Cantidad de preguntas nuevas a generar"
+        required: false
+        default: "7"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-questions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generar nuevas preguntas verificadas (Wikidata + Krillion + IA opcional)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 scripts/auto_refresh.py --count "${{ github.event.inputs.count || '7' }}" --sync-krillion
+
+      - name: Publicar cambios si hay preguntas nuevas
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "gambon-bot"
+            git config user.email "gambon-bot@users.noreply.github.com"
+            git add data/questions.json data/generator_state.json
+            git commit -m "chore(data): auto-refresco diario de preguntas ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "Sin cambios nuevos hoy."
+          fi
