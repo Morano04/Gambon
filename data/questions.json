@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "mode": "zero-storage-live",
   "questions": [
     {
@@ -1265,6 +1265,90 @@
         "type": "eu_club",
         "countryQid": "Q38",
         "countryName": "Italia"
+      }
+    },
+    {
+      "id": "q148",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Países Bajos",
+      "fact": "Países Bajos cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q55",
+        "countryName": "Países Bajos"
+      }
+    },
+    {
+      "id": "q149",
+      "category": "geografia",
+      "region": "es_eu",
+      "prompt": "Nombra una ciudad de Noruega",
+      "fact": "Noruega cuenta con un rico entramado urbano que combina grandes metrópolis con ciudades históricas de tamaño medio.",
+      "liveRule": {
+        "type": "eu_city",
+        "countryQid": "Q20",
+        "countryName": "Noruega"
+      }
+    },
+    {
+      "id": "q150",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Alemania",
+      "fact": "El fútbol de clubes en Alemania cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q183",
+        "countryName": "Alemania"
+      }
+    },
+    {
+      "id": "q151",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Francia",
+      "fact": "El fútbol de clubes en Francia cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q142",
+        "countryName": "Francia"
+      }
+    },
+    {
+      "id": "q152",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Portugal",
+      "fact": "El fútbol de clubes en Portugal cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q45",
+        "countryName": "Portugal"
+      }
+    },
+    {
+      "id": "q153",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Países Bajos",
+      "fact": "El fútbol de clubes en Países Bajos cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q55",
+        "countryName": "Países Bajos"
+      }
+    },
+    {
+      "id": "q154",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Bélgica",
+      "fact": "El fútbol de clubes en Bélgica cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q31",
+        "countryName": "Bélgica"
       }
     }
   ]
