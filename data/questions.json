@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "mode": "zero-storage-live",
   "questions": [
     {
@@ -1349,6 +1349,82 @@
         "type": "eu_club",
         "countryQid": "Q31",
         "countryName": "Bélgica"
+      }
+    },
+    {
+      "id": "q155",
+      "category": "deportes",
+      "region": "es_eu",
+      "prompt": "Nombra un club de fútbol de Polonia",
+      "fact": "El fútbol de clubes en Polonia cuenta con entidades centenarias repartidas por múltiples divisiones profesionales y regionales.",
+      "liveRule": {
+        "type": "eu_club",
+        "countryQid": "Q36",
+        "countryName": "Polonia"
+      }
+    },
+    {
+      "id": "q156",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra una película dirigida por Steven Spielberg",
+      "fact": "La filmografía de Steven Spielberg incluye títulos fundamentales en la historia del cine internacional.",
+      "liveRule": {
+        "type": "director_film",
+        "directorQid": "Q8877"
+      }
+    },
+    {
+      "id": "q157",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra una película dirigida por Martin Scorsese",
+      "fact": "La filmografía de Martin Scorsese incluye títulos fundamentales en la historia del cine internacional.",
+      "liveRule": {
+        "type": "director_film",
+        "directorQid": "Q41148"
+      }
+    },
+    {
+      "id": "q158",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película dirigida por Alfred Hitchcock",
+      "fact": "La filmografía de Alfred Hitchcock incluye títulos fundamentales en la historia del cine internacional.",
+      "liveRule": {
+        "type": "director_film",
+        "directorQid": "Q7374"
+      }
+    },
+    {
+      "id": "q159",
+      "category": "cultura",
+      "region": "global",
+      "prompt": "Nombra una película dirigida por Stanley Kubrick",
+      "fact": "La filmografía de Stanley Kubrick incluye títulos fundamentales en la historia del cine internacional.",
+      "liveRule": {
+        "type": "director_film",
+        "directorQid": "Q2001"
+      }
+    },
+    {
+      "id": "q160",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película española estrenada en los años 70",
+      "fact": "El cine español de los años 70 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
+      "liveRule": {
+        "type": "es_film"
+      }
+    },
+    {
+      "id": "q161",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película española estrenada en los años 80",
+      "fact": "El cine español de los años 80 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
+      "liveRule": {
+        "type": "es_film"
       }
     }
   ]
