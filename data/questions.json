@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "mode": "zero-storage-live",
   "questions": [
     {
@@ -1423,6 +1423,46 @@
       "region": "es_eu",
       "prompt": "Nombra una película española estrenada en los años 80",
       "fact": "El cine español de los años 80 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
+      "liveRule": {
+        "type": "es_film"
+      }
+    },
+    {
+      "id": "q162",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película española estrenada en los años 90",
+      "fact": "El cine español de los años 90 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
+      "liveRule": {
+        "type": "es_film"
+      }
+    },
+    {
+      "id": "q163",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película española estrenada en la década de 2000",
+      "fact": "El cine español de la década de 2000 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
+      "liveRule": {
+        "type": "es_film"
+      }
+    },
+    {
+      "id": "q164",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película española estrenada en la década de 2010",
+      "fact": "El cine español de la década de 2010 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
+      "liveRule": {
+        "type": "es_film"
+      }
+    },
+    {
+      "id": "q165",
+      "category": "cultura",
+      "region": "es_eu",
+      "prompt": "Nombra una película española estrenada en la década de 2020",
+      "fact": "El cine español de la década de 2020 dejó obras premiadas tanto en los Goya como en los grandes festivales internacionales.",
       "liveRule": {
         "type": "es_film"
       }
