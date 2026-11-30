@@ -80,9 +80,11 @@
   ],
   "krillionSeenPrompts": [
     "Name a body of water that touches at least two countries",
+    "Name a bone or joint in the human body",
     "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",
     "Name a city on an island (towns count too)",
     "Name a clothing retailer with stores in more than one country",
+    "Name a country ending in -ia",
     "Name a country that has an A as its second letter",
     "Name a device a smartphone can do the job of",
     "Name a first-person shooter game",
@@ -93,6 +95,7 @@
     "Name a live-action movie released in the 2010s (1,000+ IMDb votes)",
     "Name a living reptile",
     "Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify",
+    "Name a part of a musical instrument",
     "Name a person who has appeared on a banknote or coin issued for everyday use",
     "Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)",
     "Name a protagonist from a book that sold at least 500,000 copies (no manga)",
@@ -100,12 +103,16 @@
     "Name a song on a movie soundtrack from Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky",
     "Name a sport where you're allowed to kick the ball",
     "Name a sport where you’re allowed to kick your opponent",
+    "Name a supply or product meant for pets",
+    "Name a surgery or procedure people get for cosmetic reasons",
     "Name a term for a division of land (like a country)",
     "Name a term from astrology",
     "Name a video game company",
     "Name a way to travel in or on water",
     "Name an album by an artist with more than 1 million monthly listeners on Spotify",
     "Name an animal with webbed feet",
-    "Name something from the human body that a living person can donate to another person"
+    "Name something a weather forecast predicts",
+    "Name something from the human body that a living person can donate to another person",
+    "Name something used to do laundry"
   ]
 }
