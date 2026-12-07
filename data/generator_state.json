@@ -80,10 +80,13 @@
   ],
   "krillionSeenPrompts": [
     "Name a TV show that first aired between 2000 and 2009 (1,000+ IMDb votes)",
+    "Name a TV show that has a movie based on it",
     "Name a bank where you can open a personal account",
     "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
     "Name a body of water that touches at least two countries",
     "Name a bone or joint in the human body",
+    "Name a brand of headphones or earbuds",
+    "Name a city in China or Russia (towns count too)",
     "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",
     "Name a city on an island (towns count too)",
     "Name a city or town that starts with the letter M",
@@ -119,6 +122,7 @@
     "Name a person who has appeared on a banknote or coin issued for everyday use",
     "Name a piece of information printed on a receipt",
     "Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)",
+    "Name a procedure you can get at the dentist",
     "Name a protagonist from a book that sold at least 500,000 copies (no manga)",
     "Name a series with at least three movies (1000+ imdb votes)",
     "Name a shoe brand",
@@ -148,6 +152,8 @@
     "Name an album by an artist with more than 1 million monthly listeners on Spotify",
     "Name an animal with webbed feet",
     "Name an animal without legs (no fish)",
+    "Name an app with at least 100,000 ratings on the App Store (in any country)",
+    "Name an area of law a lawyer can specialize in",
     "Name an artist featured on a song by Drake, Taylor Swift, Justin Bieber, or Bad Bunny",
     "Name an empire or ruling dynasty from history",
     "Name an ice cream or frozen yogurt brand",
@@ -155,6 +161,7 @@
     "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
     "Name something a weather forecast predicts",
     "Name something from the human body that a living person can donate to another person",
+    "Name something that comes in pairs",
     "Name something used to do laundry"
   ]
 }
