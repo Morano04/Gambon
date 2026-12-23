@@ -79,11 +79,13 @@
     "muni_prov:Q95088"
   ],
   "krillionSeenPrompts": [
+    "Name a Christmas song or carol",
     "Name a TV channel for kids",
     "Name a TV show based on a book or comic (no manga)",
     "Name a TV show that first aired between 2000 and 2009 (1,000+ IMDb votes)",
     "Name a TV show that has a movie based on it",
     "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+    "Name a TV show where the main character is female (1,000+ IMDb votes)",
     "Name a bank where you can open a personal account",
     "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
     "Name a body of water that touches at least two countries",
@@ -107,6 +109,7 @@
     "Name a cookie, biscuit, or cracker brand",
     "Name a country ending in -ia",
     "Name a country entirely south of the equator",
+    "Name a country that has a coastline and isn’t an island nation",
     "Name a country that has an A as its second letter",
     "Name a country that ranks in its continent’s top 5 by population",
     "Name a country that shares a land border with exactly one or two other countries",
@@ -144,6 +147,7 @@
     "Name a job that involves drawing",
     "Name a job where you perform for a live audience",
     "Name a job where you wear gloves",
+    "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
     "Name a kind of suit you can wear",
     "Name a live-action movie released in the 2010s (1,000+ IMDb votes)",
     "Name a living animal native to a desert (polar deserts don't count)",
@@ -216,6 +220,7 @@
     "Name a way to say thank you in any language (phrases over 2 words don't count)",
     "Name a way to travel in or on water",
     "Name a website or app where you can list something for sale",
+    "Name a word for someone in a particular age group (like toddler)",
     "Name an East Asian food or drink",
     "Name an action movie (1,000+ IMDb votes)",
     "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
@@ -243,6 +248,7 @@
     "Name something a chat app lets you do to a message before or after it’s sent",
     "Name something a waiter brings to your table other than food or drinks",
     "Name something a weather forecast predicts",
+    "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
     "Name something designed to be swung by hand",
     "Name something designed to be used once and thrown away",
     "Name something designed to spray water",
@@ -259,6 +265,7 @@
     "Name something you fill with water before using it",
     "Name something you pick up by its handle",
     "Name something you rub or wipe your body with to get clean",
+    "Name something you trim",
     "Name something you wear on your head",
     "Name two countries that share a land border (like USA, Mexico)"
   ]
