@@ -79,6 +79,7 @@
     "muni_prov:Q95088"
   ],
   "krillionSeenPrompts": [
+    "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
     "Name a Christmas film",
     "Name a Christmas song or carol",
     "Name a TV channel for kids",
@@ -138,6 +139,7 @@
     "Name a device designed to heat something up",
     "Name a device with a one-word name ending in -meter or -scope",
     "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+    "Name a dog breed that weighs under 25 pounds (11 kg) on average",
     "Name a fictional couple (like Romeo and Juliet)",
     "Name a fictional monkey, ape, or other non-human primate",
     "Name a fictional prince or princess",
@@ -148,6 +150,7 @@
     "Name a flower that naturally blooms yellow or white",
     "Name a food or drink served at Christmas (as part of an established cultural tradition)",
     "Name a food that's smaller than a grape (one whole piece, not cut up)",
+    "Name a food that’s served rolled up",
     "Name a form medicine comes in (like a pill)",
     "Name a fruit or vegetable that’s red or purple on the outside",
     "Name a fruit that’s fuzzy, hairy, or spiky on the outside",
@@ -157,6 +160,7 @@
     "Name a game you can play without any equipment",
     "Name a green fruit or vegetable",
     "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+    "Name a holiday celebrated anywhere in the world in January, February, March, or April",
     "Name a holiday that falls on a different date depending on the year",
     "Name a job that ends in -ist",
     "Name a job that involves drawing",
@@ -287,6 +291,7 @@
     "Name an international brand based in Europe",
     "Name an object with a hinge",
     "Name an official currency of a country in Europe or Asia",
+    "Name one of the 50 largest countries in the world by area",
     "Name one of the world’s 100 most populous cities (by the UN)",
     "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
     "Name something a chat app lets you do to a message before or after it’s sent",
@@ -313,6 +318,7 @@
     "Name something that retracts",
     "Name something that's legal in some countries and illegal in others (no violence or abuse)",
     "Name something that’s naturally pink",
+    "Name something that’s naturally white",
     "Name something transparent (no liquids or gases)",
     "Name something used to do laundry",
     "Name something with a built-in drain",
@@ -322,6 +328,7 @@
     "Name something you pick up by its handle",
     "Name something you rub or wipe your body with to get clean",
     "Name something you trim",
+    "Name something you wear on your hands, fingers, or wrists",
     "Name something you wear on your head",
     "Name two countries that share a land border (like USA, Mexico)"
   ]
